@@ -1,597 +1,365 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Algorixis Innova | Automatización con IA + Sistemas ISO para Latinoamérica</title>
-    <meta name="description" content="Automatiza tu negocio con IA, chatbots inteligentes y sistemas de gestión ISO. Desde influencers hasta empresas industriales.">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        primary: '#0891b2',
-                        secondary: '#0e7490',
-                        dark: '#0c4a6e',
-                        accent: '#22d3ee'
-                    },
-                    animation: {
-                        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
-                        'float': 'float 6s ease-in-out infinite',
-                    },
-                    keyframes: {
-                        float: {
-                            '0%, 100%': { transform: 'translateY(0)' },
-                            '50%': { transform: 'translateY(-20px)' },
-                        }
-                    }
-                }
-            }
-        }
-    </script>
-    <style>
-        .gradient-text {
-            background: linear-gradient(135deg, #0891b2 0%, #22d3ee 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-        }
-        .gradient-bg {
-            background: linear-gradient(135deg, #0c4a6e 0%, #0891b2 100%);
-        }
-        .glass-effect {
-            background: rgba(255, 255, 255, 0.05);
-            backdrop-filter: blur(10px);
-            border: 1px solid rgba(255, 255, 255, 0.1);
-        }
-        .circuit-pattern {
-            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%230891b2' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Algorixis Innova</title>
+<meta name="claude:search" content="Sitio web de Algorixis Innova, un sistema de gestión para pymes argentinas que une ERP, calidad ISO y facturación electrónica ARCA. Muestra los rubros, los planes, el programa beta y un formulario de contacto. Landing page de software de gestión empresarial en tonos azul petróleo y cian.">
+<meta name="description" content="Innova 2.0: gestión, calidad ISO y facturación ARCA en un solo sistema, con paquetes por rubro para pymes del NOA y de toda la Argentina.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#071a24);--ink:light-dark(#0b1f2a,#e6f4f8);--mute:light-dark(#4a6270,#9fbac6);
+--deep:#0c4a6e;--deep2:#0a3a57;--sea:#0891b2;--cyan:#22d3ee;--alt:light-dark(#ecf8fb,#0b2633);--line:light-dark(#d4e6ec,#1b3d4c);
+--card:light-dark(#ffffff,#0d2a38);--warn:#f97316}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Manrope,Inter,sans-serif;line-height:1.08;margin:0 0 .4em}
+h1{font-size:clamp(34px,5vw,52px);font-weight:800}
+h2{font-size:clamp(28px,3.6vw,40px);font-weight:800}
+h3{font-size:19px;font-weight:700}
+p{margin:0 0 1em;max-width:68ch}
+a{color:inherit}
+img,svg{max-width:100%}
+.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+.alt{background:var(--alt)}
+.lead{font-size:18px;color:var(--mute)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:10px;font-weight:600;text-decoration:none;border:2px solid transparent;cursor:pointer;font-size:16px}
+.btn.p{background:var(--cyan);color:#06222e}
+.btn.s{border-color:currentColor;color:inherit;background:transparent}
+.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--cyan);outline-offset:2px}
+
+/* nav */
+nav{position:sticky;top:0;z-index:5;background:var(--deep);color:#fff}
+nav .wrap{display:flex;align-items:center;gap:20px;min-height:64px;padding-inline:max(5vw,16px);max-width:none}
+.logo{font:800 19px Manrope,sans-serif;text-decoration:none;display:flex;align-items:center;gap:10px;margin-right:auto}
+.logo i{width:30px;height:30px;border-radius:8px;background:linear-gradient(135deg,var(--cyan),var(--sea));display:grid;place-items:center;font-style:normal;color:#06222e}
+.links{display:flex;gap:22px;flex-wrap:wrap}
+.links a{text-decoration:none;opacity:.88}
+.links a:hover{opacity:1;text-decoration:underline}
+@media(max-width:760px){.links{display:none}}
+
+/* hero */
+.hero{background:linear-gradient(160deg,var(--deep) 0%,var(--deep2) 100%);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,4vw,56px);align-items:center}
+@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.hero p.lead{color:#cde9f2}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px}
+.facts{display:flex;gap:28px;flex-wrap:wrap;margin-top:28px;color:#cde9f2;font-size:15px}
+.facts b{display:block;font:800 22px Manrope,sans-serif;color:#fff}
+
+/* mockup */
+.app{background:#f4fafc;color:#0b1f2a;border-radius:14px;box-shadow:0 30px 60px -20px rgba(0,0,0,.55);overflow:hidden;font-size:13px}
+.app .bar{display:flex;align-items:center;gap:6px;background:#dceef4;padding:9px 12px}
+.app .bar span{width:10px;height:10px;border-radius:50%;background:#9cc3d1}
+.app .bar em{margin-left:10px;font-style:normal;color:#4a6270}
+.app .in{display:grid;grid-template-columns:120px minmax(0,1fr)}
+.side{background:#0c4a6e;color:#cde9f2;padding:12px 10px;display:flex;flex-direction:column;gap:6px}
+.side div{padding:6px 8px;border-radius:6px}
+.side .on{background:#22d3ee;color:#06222e;font-weight:600}
+.main{padding:14px;display:grid;gap:12px}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.kpi{background:#fff;border:1px solid #d4e6ec;border-radius:8px;padding:8px 10px}
+.kpi small{display:block;color:#4a6270}
+.kpi b{font:800 20px Manrope,sans-serif}
+.kpi .up{color:#0e7490;font-size:12px}
+.kpi .dn{color:#c2410c;font-size:12px}
+.chart{background:#fff;border:1px solid #d4e6ec;border-radius:8px;padding:10px}
+.chart small{color:#4a6270}
+.bars{display:flex;align-items:flex-end;gap:6px;height:84px;margin-top:8px}
+.bars i{flex:1;background:#0891b2;border-radius:3px 3px 0 0}
+.bars i.g{background:#22d3ee}
+.rows{background:#fff;border:1px solid #d4e6ec;border-radius:8px}
+.rows div{display:grid;grid-template-columns:70px minmax(0,1fr) 92px;gap:8px;padding:7px 10px;border-top:1px solid #e6f0f3;align-items:center}
+.rows div:first-child{border-top:0;color:#4a6270;font-weight:600}
+.tag{border-radius:20px;padding:2px 8px;font-size:11px;text-align:center;font-weight:600}
+.t1{background:#ffedd5;color:#9a3412}.t2{background:#cffafe;color:#155e75}.t3{background:#dcfce7;color:#166534}
+@media(max-width:520px){.app .in{grid-template-columns:minmax(0,1fr)}.side{display:none}}
+.note{font-size:13px;color:#9fc6d4;margin-top:10px}
+
+/* grids */
+.g3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px;margin-top:28px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.card p{color:var(--mute);margin:0}
+.card .ico{width:44px;height:44px;border-radius:10px;background:var(--alt);display:grid;place-items:center;margin-bottom:14px}
+.card .ico svg{width:24px;height:24px;stroke:var(--sea);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.card ul{margin:10px 0 0;padding-left:18px;color:var(--mute)}
+.card ul li{margin:3px 0}
+
+/* plans */
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:18px;margin-top:28px}
+.plan{border:2px solid var(--line);border-radius:16px;padding:26px;background:var(--card);display:flex;flex-direction:column}
+.plan.f{border-color:var(--sea)}
+.plan .who{color:var(--mute);font-size:15px;min-height:3em}
+.plan ul{list-style:none;padding:0;margin:14px 0 22px;flex:1}
+.plan li{padding:7px 0 7px 26px;border-top:1px solid var(--line);position:relative}
+.plan li::before{content:"";position:absolute;left:4px;top:15px;width:11px;height:6px;border-left:2px solid var(--sea);border-bottom:2px solid var(--sea);transform:rotate(-45deg)}
+.plan .price{font:800 22px Manrope,sans-serif;margin:6px 0}
+.extra{margin-top:18px;color:var(--mute);font-size:15px}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:0;margin-top:28px;counter-reset:s}
+.step{padding:18px 20px 18px 0;border-top:4px solid var(--sea);counter-increment:s}
+.step:nth-child(2){border-color:#0e7490}.step:nth-child(3){border-color:var(--deep)}.step:nth-child(4){border-color:var(--cyan)}
+.step b{display:block;font:800 18px Manrope,sans-serif;margin:10px 0 4px}
+.step b::before{content:counter(s) ". "}
+.step p{color:var(--mute);margin:0}
+
+/* beta */
+.beta{background:var(--sea);color:#fff}
+.beta .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:36px;align-items:center}
+@media(max-width:860px){.beta .wrap{grid-template-columns:minmax(0,1fr)}}
+.beta p{color:#e0f7fb}
+.beta ol{margin:0;padding-left:20px}
+.beta li{margin:6px 0}
+.beta .btn.p{background:#fff;color:var(--deep)}
+
+/* apps */
+.apps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px;margin-top:24px}
+.appc{border-left:4px solid var(--cyan);padding:12px 16px;background:var(--card);border-radius:0 10px 10px 0}
+.appc b{display:block;font-family:Manrope,sans-serif}
+.appc small{color:var(--mute)}
+.soon{display:inline-block;font-size:12px;background:var(--alt);color:var(--mute);border-radius:20px;padding:1px 9px;margin-left:6px}
+
+/* contact */
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:40px}
+@media(max-width:860px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+form{display:grid;gap:14px}
+.row2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:14px}
+label{display:grid;gap:5px;font-weight:600;font-size:15px}
+input,select,textarea{font:16px Inter,sans-serif;padding:11px 12px;border-radius:9px;border:1px solid var(--line);background:var(--card);color:var(--ink);min-height:46px}
+textarea{min-height:110px;resize:vertical}
+#ok{display:none;background:var(--alt);border-radius:10px;padding:14px}
+.mail{font-weight:600;color:var(--sea);word-break:break-all}
+
+footer{background:var(--deep);color:#cde9f2;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between}
+footer p{margin:0;max-width:60ch}
+footer a{color:#fff}
+</style>
 </head>
-<body class="bg-gray-900 text-white circuit-pattern">
+<body>
 
-    <!-- Navegación -->
-    <nav class="fixed w-full z-50 glass-effect border-b border-cyan-900/30">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex justify-between items-center h-20">
-                <div class="flex items-center space-x-3">
-                    <div class="w-12 h-12 gradient-bg rounded-lg flex items-center justify-center">
-                        <i class="fas fa-microchip text-2xl text-white"></i>
-                    </div>
-                    <span class="text-2xl font-bold gradient-text">ALGORIXIS INNOVA</span>
-                </div>
-                <div class="hidden md:flex space-x-8">
-                    <a href="#servicios" class="hover:text-cyan-400 transition">Servicios</a>
-                    <a href="#tecnologia" class="hover:text-cyan-400 transition">Tecnología</a>
-                    <a href="#soluciones" class="hover:text-cyan-400 transition">Soluciones</a>
-                    <a href="#contacto" class="gradient-bg px-6 py-2 rounded-full hover:shadow-lg hover:shadow-cyan-500/50 transition">Contacto</a>
-                </div>
+<nav aria-label="Principal">
+  <div class="wrap">
+    <a class="logo" href="#inicio"><i>A</i>ALGORIXIS INNOVA</a>
+    <div class="links">
+      <a href="#rubros">Rubros</a>
+      <a href="#planes">Planes</a>
+      <a href="#beta">Programa beta</a>
+      <a href="#iso">Consultoría ISO</a>
+      <a href="#contacto">Contacto</a>
+    </div>
+    <a class="btn p" href="#contacto">Pedir demo</a>
+  </div>
+</nav>
+
+<header class="hero band" id="inicio">
+  <div class="wrap">
+    <div>
+      <h1>Gestión, calidad ISO y facturación ARCA en un solo sistema</h1>
+      <p class="lead">Innova 2.0 ordena ventas, compras, stock, finanzas y el sistema de gestión ISO de tu empresa. Cada rubro tiene su propio paquete: obras, órdenes de fabricación, lotes o contratos de servicio.</p>
+      <div class="cta">
+        <a class="btn p" href="#contacto">Pedir una demostración</a>
+        <a class="btn s" href="#beta">Sumarme a la beta</a>
+      </div>
+      <div class="facts">
+        <div><b>6 rubros</b>con paquete propio</div>
+        <div><b>ISO 9001 · 14001 · 45001</b>registros listos para auditar</div>
+        <div><b>ARCA</b>factura electrónica con CAE y QR</div>
+      </div>
+    </div>
+    <div>
+      <div class="app" role="img" aria-label="Vista del tablero de Innova con indicadores de calidad, un gráfico de no conformidades por mes y una lista de hallazgos abiertos">
+        <div class="bar"><span></span><span></span><span></span><em>Innova · Tablero de calidad</em></div>
+        <div class="in">
+          <div class="side">
+            <div>Inicio</div><div>Ventas</div><div>Stock</div><div class="on">Calidad y SIG</div><div>Documentos</div><div>SST</div><div>Tableros</div>
+          </div>
+          <div class="main">
+            <div class="kpis">
+              <div class="kpi"><small>Hallazgos abiertos</small><b>14</b> <span class="dn">+3 vs. mes ant.</span></div>
+              <div class="kpi"><small>Acciones cerradas a tiempo</small><b>87 %</b> <span class="up">+6 pts</span></div>
+              <div class="kpi"><small>Entregas en fecha</small><b>92 %</b> <span class="up">+2 pts</span></div>
             </div>
+            <div class="chart"><small>No conformidades por mes</small>
+              <div class="bars"><i style="height:70%"></i><i style="height:82%"></i><i style="height:64%"></i><i style="height:58%"></i><i style="height:49%"></i><i class="g" style="height:41%"></i></div>
+            </div>
+            <div class="rows">
+              <div><span>N.º</span><span>Hallazgo</span><span>Estado</span></div>
+              <div><span>H-0231</span><span>Soldadura sin WPS vigente en OT 118</span><span class="tag t1">Abierto</span></div>
+              <div><span>H-0229</span><span>Calibre sin certificado de calibración</span><span class="tag t2">En análisis</span></div>
+              <div><span>H-0224</span><span>EPP faltante en sector pintura</span><span class="tag t3">Cerrado</span></div>
+            </div>
+          </div>
         </div>
-    </nav>
+      </div>
+      <p class="note">Datos de ejemplo.</p>
+    </div>
+  </div>
+</header>
 
-    <!-- Hero Section -->
-    <section class="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden">
-        <div class="absolute inset-0 gradient-bg opacity-20"></div>
-        <div class="absolute inset-0 bg-gradient-to-b from-transparent via-gray-900/50 to-gray-900"></div>
-        
-        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <div class="animate-float mb-8">
-                <div class="w-32 h-32 mx-auto gradient-bg rounded-2xl flex items-center justify-center shadow-2xl shadow-cyan-500/50">
-                    <i class="fas fa-brain text-6xl text-white"></i>
-                </div>
-            </div>
-            
-            <h1 class="text-5xl md:text-7xl font-bold mb-6 leading-tight">
-                Automatización con <span class="gradient-text">Inteligencia Artificial</span><br>
-                <span class="text-3xl md:text-5xl text-gray-300">y Sistemas de Gestión ISO</span>
-            </h1>
-            
-            <p class="text-xl md:text-2xl text-gray-400 mb-12 max-w-4xl mx-auto">
-                Desde contenido automatizado para influencers hasta la excelencia operacional de empresas industriales. 
-                <span class="text-cyan-400">Soluciones escalables para Latinoamérica.</span>
-            </p>
-            
-            <div class="flex flex-col md:flex-row gap-6 justify-center items-center">
-                <a href="#contacto" class="gradient-bg px-10 py-4 rounded-full text-xl font-semibold hover:shadow-2xl hover:shadow-cyan-500/50 transition transform hover:scale-105">
-                    <i class="fas fa-rocket mr-2"></i> Transforma tu Negocio
-                </a>
-                <a href="#servicios" class="border-2 border-cyan-500 px-10 py-4 rounded-full text-xl font-semibold hover:bg-cyan-500/20 transition">
-                    <i class="fas fa-play-circle mr-2"></i> Ver Soluciones
-                </a>
-            </div>
+<section class="band" id="rubros">
+  <div class="wrap">
+    <h2>Un paquete para cada rubro</h2>
+    <p class="lead">Todos los clientes usan el mismo núcleo. Lo que cambia es qué se activa y cómo se configura para tu tipo de empresa.</p>
+    <div class="g3" id="rubrosList"></div>
+  </div>
+</section>
 
-            <div class="mt-16 grid grid-cols-1 md:grid-cols-3 gap-8 max-w-4xl mx-auto">
-                <div class="glass-effect p-6 rounded-xl">
-                    <div class="text-4xl font-bold text-cyan-400 mb-2">24/7</div>
-                    <div class="text-gray-400">Automatización Inteligente</div>
-                </div>
-                <div class="glass-effect p-6 rounded-xl">
-                    <div class="text-4xl font-bold text-cyan-400 mb-2">ISO</div>
-                    <div class="text-gray-400">Certificación Profesional</div>
-                </div>
-                <div class="glass-effect p-6 rounded-xl">
-                    <div class="text-4xl font-bold text-cyan-400 mb-2">LATAM</div>
-                    <div class="text-gray-400">Cobertura Regional</div>
-                </div>
-            </div>
-        </div>
-    </section>
+<section class="band alt" id="planes">
+  <div class="wrap">
+    <h2>Tres planes, según dónde está tu empresa</h2>
+    <p class="lead">Precios a medida de la cantidad de usuarios y sucursales. Te pasamos la cotización después de una primera charla.</p>
+    <div class="plans" id="plansList"></div>
+    <p class="extra">La implementación, la migración de datos, la capacitación y los desarrollos a medida se cotizan aparte.</p>
+  </div>
+</section>
 
-    <!-- Servicios Principales -->
-    <section id="servicios" class="py-24 relative">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-16">
-                <h2 class="text-4xl md:text-5xl font-bold mb-4">
-                    <span class="gradient-text">Servicios Principales</span>
-                </h2>
-                <p class="text-xl text-gray-400">Automatización que escala contigo</p>
-            </div>
+<section class="band" id="como">
+  <div class="wrap">
+    <h2>Cómo empezamos a trabajar</h2>
+    <div class="steps">
+      <div class="step"><b>Diagnóstico</b><p>Relevamos tus procesos, tus planillas y las normas que certificás o querés certificar.</p></div>
+      <div class="step"><b>Configuración</b><p>Activamos el paquete de tu rubro, cargamos tus datos fiscales y migramos lo que ya tenés.</p></div>
+      <div class="step"><b>Capacitación</b><p>Formamos a cada área con sus propios casos hasta que deja las planillas paralelas.</p></div>
+      <div class="step"><b>Soporte y mejora</b><p>Acompañamos el uso diario y sumamos los ajustes que tu operación va pidiendo.</p></div>
+    </div>
+  </div>
+</section>
 
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                <!-- Automatización IA -->
-                <div class="glass-effect p-8 rounded-2xl hover:shadow-2xl hover:shadow-cyan-500/20 transition group">
-                    <div class="w-16 h-16 gradient-bg rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition">
-                        <i class="fas fa-robot text-3xl"></i>
-                    </div>
-                    <h3 class="text-2xl font-bold mb-4">Chatbots con IA Avanzada</h3>
-                    <ul class="space-y-3 text-gray-400">
-                        <li><i class="fas fa-check text-cyan-400 mr-2"></i> Atención 24/7 automatizada</li>
-                        <li><i class="fas fa-check text-cyan-400 mr-2"></i> Ventas y lead generation</li>
-                        <li><i class="fas fa-check text-cyan-400 mr-2"></i> Integración WhatsApp/Web</li>
-                        <li><i class="fas fa-check text-cyan-400 mr-2"></i> IA conversacional inteligente</li>
-                    </ul>
-                </div>
+<section class="band beta" id="beta">
+  <div class="wrap">
+    <div>
+      <h2>Programa beta Innova 2.0</h2>
+      <p>Buscamos entre 3 y 5 empresas que quieran usar Innova 2.0 antes del lanzamiento y ayudarnos a mejorarlo. A cambio, tienen un descuento especial en la suscripción cuando el producto salga a la venta.</p>
+      <a class="btn p" href="#contacto" data-need="Programa beta">Quiero participar</a>
+    </div>
+    <div>
+      <ol>
+        <li>Instalás la demo y elegís tu rubro.</li>
+        <li>Recorrés los módulos con datos de ejemplo.</li>
+        <li>Hacés un circuito completo: presupuesto, venta y cobro.</li>
+        <li>Nos dejás tus comentarios desde cada pantalla, una vez por semana.</li>
+      </ol>
+    </div>
+  </div>
+</section>
 
-                <!-- Contenido Automatizado -->
-                <div class="glass-effect p-8 rounded-2xl hover:shadow-2xl hover:shadow-cyan-500/20 transition group">
-                    <div class="w-16 h-16 gradient-bg rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition">
-                        <i class="fas fa-video text-3xl"></i>
-                    </div>
-                    <h3 class="text-2xl font-bold mb-4">Contenido para Influencers</h3>
-                    <ul class="space-y-3 text-gray-400">
-                        <li><i class="fas fa-check text-cyan-400 mr-2"></i> Generación automática de posts</li>
-                        <li><i class="fas fa-check text-cyan-400 mr-2"></i> Edición de video con IA</li>
-                        <li><i class="fas fa-check text-cyan-400 mr-2"></i> Programación inteligente</li>
-                        <li><i class="fas fa-check text-cyan-400 mr-2"></i> Análisis de engagement</li>
-                    </ul>
-                </div>
+<section class="band alt" id="iso">
+  <div class="wrap">
+    <h2>Consultoría ISO con el sistema incluido</h2>
+    <p class="lead">Implementamos la norma y el sistema al mismo tiempo: los procedimientos, registros e indicadores quedan cargados en Innova desde el primer día.</p>
+    <div class="g3">
+      <div class="card"><h3>ISO 9001 · Calidad</h3><p>No conformidades, acciones correctivas, auditorías internas, objetivos y revisión por la dirección.</p></div>
+      <div class="card"><h3>ISO 14001 · Ambiente</h3><p>Aspectos e impactos, requisitos legales, monitoreos y gestión de residuos y efluentes.</p></div>
+      <div class="card"><h3>ISO 45001 · Seguridad y salud</h3><p>Matriz de riesgos, accidentes e incidentes, EPP, capacitaciones y permisos de trabajo.</p></div>
+    </div>
+    <h3 style="margin-top:40px">Apps complementarias</h3>
+    <p>Herramientas con la marca Innova para áreas puntuales de tu empresa.</p>
+    <div class="apps" id="appsList"></div>
+  </div>
+</section>
 
-                <!-- Automatización de Procesos -->
-                <div class="glass-effect p-8 rounded-2xl hover:shadow-2xl hover:shadow-cyan-500/20 transition group">
-                    <div class="w-16 h-16 gradient-bg rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition">
-                        <i class="fas fa-cogs text-3xl"></i>
-                    </div>
-                    <h3 class="text-2xl font-bold mb-4">RPA y Automatización</h3>
-                    <ul class="space-y-3 text-gray-400">
-                        <li><i class="fas fa-check text-cyan-400 mr-2"></i> Automatización de tareas repetitivas</li>
-                        <li><i class="fas fa-check text-cyan-400 mr-2"></i> Integración de sistemas</li>
-                        <li><i class="fas fa-check text-cyan-400 mr-2"></i> Flujos de trabajo inteligentes</li>
-                        <li><i class="fas fa-check text-cyan-400 mr-2"></i> Reducción de costos operativos</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </section>
+<section class="band contact" id="contacto">
+  <div class="wrap">
+    <div>
+      <h2>Hablemos de tu empresa</h2>
+      <p class="lead">Contanos tu rubro y qué querés ordenar primero. Te respondemos con una propuesta de demostración.</p>
+      <p>Escribinos a<br><a class="mail" href="mailto:algorixisinova@gmail.com">algorixisinova@gmail.com</a></p>
+      <p>Estamos en San Miguel de Tucumán y trabajamos con empresas de todo el país.</p>
+    </div>
+    <form id="f" novalidate>
+      <div class="row2">
+        <label for="fn">Nombre<input id="fn" name="nombre" autocomplete="name" required></label>
+        <label for="fe">Empresa<input id="fe" name="empresa" autocomplete="organization"></label>
+      </div>
+      <div class="row2">
+        <label for="fm">Email<input id="fm" name="email" type="email" autocomplete="email" required></label>
+        <label for="fr">Rubro<select id="fr" name="rubro"></select></label>
+      </div>
+      <label for="fq">Qué te interesa<select id="fq" name="interes">
+        <option>Demostración de Innova 2.0</option><option>Programa beta</option><option>Consultoría ISO</option><option>Apps complementarias</option><option>Otro</option>
+      </select></label>
+      <label for="fx">Mensaje<textarea id="fx" name="mensaje"></textarea></label>
+      <button class="btn p" type="submit">Preparar el correo</button>
+      <div id="ok" role="status"></div>
+    </form>
+  </div>
+</section>
 
-    <!-- Servicios Premium -->
-    <section class="py-24 bg-gray-800/50">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-16">
-                <h2 class="text-4xl md:text-5xl font-bold mb-4">
-                    <span class="gradient-text">Servicios Premium</span>
-                </h2>
-                <p class="text-xl text-gray-400">Soluciones enterprise para empresas que buscan excelencia</p>
-            </div>
+<footer class="band">
+  <div class="wrap">
+    <p><b>ALGORIXIS INNOVA</b> · Sistemas de gestión y calidad para pymes. San Miguel de Tucumán, Argentina.</p>
+    <p>Innova se construye sobre software libre, entre otros Frappe Framework y ERPNext. Respetamos sus licencias: ver <a href="licencias/">avisos de licencia</a>.</p>
+  </div>
+</footer>
 
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
-                <!-- Sistemas ISO -->
-                <div class="glass-effect p-10 rounded-2xl border-2 border-cyan-500/30">
-                    <div class="flex items-center mb-6">
-                        <div class="w-16 h-16 gradient-bg rounded-xl flex items-center justify-center mr-6">
-                            <i class="fas fa-certificate text-3xl"></i>
-                        </div>
-                        <div>
-                            <h3 class="text-3xl font-bold">Sistemas de Gestión ISO</h3>
-                            <span class="text-cyan-400 text-sm">Certificación Internacional</span>
-                        </div>
-                    </div>
-                    <ul class="space-y-4 text-gray-300 mb-8">
-                        <li class="flex items-start">
-                            <i class="fas fa-shield-alt text-cyan-400 mt-1 mr-3"></i>
-                            <span>ISO 9001 - Gestión de Calidad</span>
-                        </li>
-                        <li class="flex items-start">
-                            <i class="fas fa-leaf text-cyan-400 mt-1 mr-3"></i>
-                            <span>ISO 14001 - Gestión Ambiental</span>
-                        </li>
-                        <li class="flex items-start">
-                            <i class="fas fa-user-shield text-cyan-400 mt-1 mr-3"></i>
-                            <span>ISO 45001 - Seguridad y Salud</span>
-                        </li>
-                        <li class="flex items-start">
-                            <i class="fas fa-lock text-cyan-400 mt-1 mr-3"></i>
-                            <span>ISO 27001 - Seguridad de la Información</span>
-                        </li>
-                        <li class="flex items-start">
-                            <i class="fas fa-file-alt text-cyan-400 mt-1 mr-3"></i>
-                            <span>Documentación, auditorías y acompañamiento completo</span>
-                        </li>
-                    </ul>
-                    <div class="gradient-bg px-6 py-3 rounded-lg inline-block">
-                        <span class="font-semibold">Ideal para: Industria, Manufactura, Servicios</span>
-                    </div>
-                </div>
+<script>
+{
+const ic={
+  gear:'<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/>',
+  wrench:'<path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/>',
+  crane:'<path d="M4 21V5h16M4 9h12M10 5v4M16 9v5M14 14h4v3h-4zM2 21h8"/>',
+  wheat:'<path d="M12 22V8M12 8c-3 0-5-2-5-5 3 0 5 2 5 5zm0 0c3 0 5-2 5-5-3 0-5 2-5 5zM12 15c-3 0-5-2-5-5 3 0 5 2 5 5zm0 0c3 0 5-2 5-5-3 0-5 2-5 5z"/>',
+  box:'<path d="M3 7l9-4 9 4-9 4-9-4zM3 7v10l9 4 9-4V7M12 11v10"/>',
+  leaf:'<path d="M5 19c0-9 6-14 15-14 0 9-5 15-14 15M5 19l7-7"/>'
+};
+const rubros=[
+  ['gear','Metalúrgica y talleres','Órdenes de fabricación con su dossier de calidad.',['Cotización técnica por plano','Trazabilidad de coladas','Soldadura: WPS, PQR y soldadores','Control dimensional y ensayos']],
+  ['wrench','Servicios y mantenimiento','La orden de trabajo en el centro: quién, dónde y con qué resultado.',['Contratos con SLA','App del técnico sin conexión','Activos del cliente con QR','Informes técnicos en PDF']],
+  ['crane','Construcción y obras','Cada gasto, hora y avance imputado a una obra.',['Cómputo y presupuesto','Certificados de avance','Parte diario con fotos','Control de subcontratistas']],
+  ['wheat','Alimentos e ingenios','Cada lote rastreado de la materia prima al cliente.',['Recepción por balanza','Zafra y molienda','Laboratorio y HACCP','Simulacro de retiro de producto']],
+  ['box','Comercio y distribución','Vender rápido, cobrar y reponer a tiempo.',['Punto de venta con ARCA','Listas de precios masivas','Preventa y reparto','Tienda online con Mercado Pago']],
+  ['leaf','Agro y agroindustria','El lote de campo y la campaña, pensado para el NOA.',['Cuaderno de campo','Partes de cosecha','Empaque y pallets','Registros GlobalG.A.P.']]
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.getElementById('rubrosList').innerHTML=rubros.map(([i,t,d,l])=>`<div class="card"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true">${ic[i]}</svg></div><h3>${esc(t)}</h3><p>${esc(d)}</p><ul>${l.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('');
 
-                <!-- Desarrollo Enterprise -->
-                <div class="glass-effect p-10 rounded-2xl border-2 border-cyan-500/30">
-                    <div class="flex items-center mb-6">
-                        <div class="w-16 h-16 gradient-bg rounded-xl flex items-center justify-center mr-6">
-                            <i class="fas fa-code text-3xl"></i>
-                        </div>
-                        <div>
-                            <h3 class="text-3xl font-bold">Desarrollo a Medida</h3>
-                            <span class="text-cyan-400 text-sm">Software Empresarial</span>
-                        </div>
-                    </div>
-                    <ul class="space-y-4 text-gray-300 mb-8">
-                        <li class="flex items-start">
-                            <i class="fas fa-building text-cyan-400 mt-1 mr-3"></i>
-                            <span>ERPs y CRMs personalizados</span>
-                        </li>
-                        <li class="flex items-start">
-                            <i class="fas fa-chart-line text-cyan-400 mt-1 mr-3"></i>
-                            <span>Dashboards y Business Intelligence</span>
-                        </li>
-                        <li class="flex items-start">
-                            <i class="fas fa-mobile-alt text-cyan-400 mt-1 mr-3"></i>
-                            <span>Aplicaciones web y móviles</span>
-                        </li>
-                        <li class="flex items-start">
-                            <i class="fas fa-plug text-cyan-400 mt-1 mr-3"></i>
-                            <span>Integraciones API complejas</span>
-                        </li>
-                        <li class="flex items-start">
-                            <i class="fas fa-server text-cyan-400 mt-1 mr-3"></i>
-                            <span>Arquitectura escalable cloud/on-premise</span>
-                        </li>
-                    </ul>
-                    <div class="gradient-bg px-6 py-3 rounded-lg inline-block">
-                        <span class="font-semibold">Ideal para: Empresas en crecimiento</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+const planes=[
+  ['Esencial','Pymes que necesitan facturar y ordenar la gestión.',['Portal Innova Hub','Ventas, compras y stock','Finanzas y contabilidad','Factura electrónica ARCA'],false],
+  ['Profesional','Empresas certificadas o en camino a certificar ISO.',['Todo lo del plan Esencial','Calidad y SIG','Control documental','Seguridad e higiene y personas','Tableros de indicadores'],true],
+  ['Integral','Empresas medianas que quieren todo en un solo sistema.',['Todo lo del plan Profesional','Paquete completo de tu rubro','Clientes y atención (CRM, WhatsApp)','Asistentes y alertas con IA'],false]
+];
+document.getElementById('plansList').innerHTML=planes.map(([n,w,l,f])=>`<div class="plan${f?' f':''}"><h3>${esc(n)}</h3><div class="who">${esc(w)}</div><div class="price">A cotizar</div><ul>${l.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><a class="btn ${f?'p':'s'}" href="#contacto" data-plan="${esc(n)}">Consultar el plan ${esc(n)}</a></div>`).join('');
 
-    <!-- Tecnología y Herramientas -->
-    <section id="tecnologia" class="py-24">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-16">
-                <h2 class="text-4xl md:text-5xl font-bold mb-4">
-                    <span class="gradient-text">Tecnología de Punta</span>
-                </h2>
-                <p class="text-xl text-gray-400">Trabajamos con las IA más potentes del mercado</p>
-            </div>
+const apps=[
+  ['Innova Finanzas','Presupuesto y control de gastos'],
+  ['Innova Inventario','Pañol, repuestos y piezas'],
+  ['Innova Publica','Blog y boletines de tu empresa'],
+  ['Innova Social','Programación de redes sociales']
+];
+document.getElementById('appsList').innerHTML=apps.map(([n,d])=>`<div class="appc"><b>${esc(n)}<span class="soon">En preparación</span></b><small>${esc(d)}</small></div>`).join('');
 
-            <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-6 mb-16">
-                <div class="glass-effect p-6 rounded-xl text-center hover:scale-110 transition">
-                    <i class="fas fa-brain text-4xl text-cyan-400 mb-3"></i>
-                    <div class="font-semibold">Qwen3.5</div>
-                    <div class="text-xs text-gray-400">IA Avanzada</div>
-                </div>
-                <div class="glass-effect p-6 rounded-xl text-center hover:scale-110 transition">
-                    <i class="fas fa-robot text-4xl text-cyan-400 mb-3"></i>
-                    <div class="font-semibold">GPT-4</div>
-                    <div class="text-xs text-gray-400">OpenAI</div>
-                </div>
-                <div class="glass-effect p-6 rounded-xl text-center hover:scale-110 transition">
-                    <i class="fas fa-comments text-4xl text-cyan-400 mb-3"></i>
-                    <div class="font-semibold">Claude</div>
-                    <div class="text-xs text-gray-400">Anthropic</div>
-                </div>
-                <div class="glass-effect p-6 rounded-xl text-center hover:scale-110 transition">
-                    <i class="fab fa-google text-4xl text-cyan-400 mb-3"></i>
-                    <div class="font-semibold">Gemini</div>
-                    <div class="text-xs text-gray-400">Google</div>
-                </div>
-                <div class="glass-effect p-6 rounded-xl text-center hover:scale-110 transition">
-                    <i class="fas fa-microchip text-4xl text-cyan-400 mb-3"></i>
-                    <div class="font-semibold">LangChain</div>
-                    <div class="text-xs text-gray-400">Orquestación</div>
-                </div>
-                <div class="glass-effect p-6 rounded-xl text-center hover:scale-110 transition">
-                    <i class="fas fa-database text-4xl text-cyan-400 mb-3"></i>
-                    <div class="font-semibold">Vector DB</div>
-                    <div class="text-xs text-gray-400">RAG Systems</div>
-                </div>
-            </div>
+const sel=document.getElementById('fr');
+sel.innerHTML=['Elegí tu rubro',...rubros.map(r=>r[1]),'Otro'].map(x=>`<option>${esc(x)}</option>`).join('');
 
-            <div class="glass-effect p-8 rounded-2xl">
-                <h3 class="text-2xl font-bold mb-6 text-center">Nuestro Stack Tecnológico</h3>
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                    <div>
-                        <h4 class="text-cyan-400 font-semibold mb-3"><i class="fas fa-code mr-2"></i>Desarrollo</h4>
-                        <ul class="space-y-2 text-gray-400">
-                            <li>React / Next.js</li>
-                            <li>Node.js / Python</li>
-                            <li>TensorFlow / PyTorch</li>
-                            <li>Docker / Kubernetes</li>
-                        </ul>
-                    </div>
-                    <div>
-                        <h4 class="text-cyan-400 font-semibold mb-3"><i class="fas fa-cloud mr-2"></i>Cloud & DevOps</h4>
-                        <ul class="space-y-2 text-gray-400">
-                            <li>AWS / Google Cloud</li>
-                            <li>GitHub Actions</li>
-                            <li>Terraform</li>
-                            <li>CI/CD Pipelines</li>
-                        </ul>
-                    </div>
-                    <div>
-                        <h4 class="text-cyan-400 font-semibold mb-3"><i class="fas fa-shield-alt mr-2"></i>Calidad ISO</h4>
-                        <ul class="space-y-2 text-gray-400">
-                            <li>Documentación digital</li>
-                            <li>Gestión de procesos</li>
-                            <li>Auditorías remotas</li>
-                            <li>Mejora continua</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+const fq=document.getElementById('fq'), fx=document.getElementById('fx');
+document.addEventListener('click',e=>{
+  const a=e.target.closest('[data-plan],[data-need]');
+  if(!a) return;
+  if(a.dataset.need){fq.value=a.dataset.need}
+  if(a.dataset.plan){fq.value='Demostración de Innova 2.0';if(!fx.value)fx.value='Me interesa el plan '+a.dataset.plan+'.'}
+});
 
-    <!-- Soluciones por Sector -->
-    <section id="soluciones" class="py-24 bg-gray-800/50">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-16">
-                <h2 class="text-4xl md:text-5xl font-bold mb-4">
-                    <span class="gradient-text">Soluciones por Sector</span>
-                </h2>
-                <p class="text-xl text-gray-400">Adaptamos la tecnología a tus necesidades específicas</p>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <!-- Influencers / Creadores -->
-                <div class="glass-effect p-8 rounded-2xl">
-                    <div class="flex items-center mb-6">
-                        <div class="w-16 h-16 gradient-bg rounded-xl flex items-center justify-center mr-6">
-                            <i class="fas fa-star text-3xl"></i>
-                        </div>
-                        <h3 class="text-2xl font-bold">Influencers & Creadores</h3>
-                    </div>
-                    <ul class="space-y-3 text-gray-300 mb-6">
-                        <li><i class="fas fa-check text-cyan-400 mr-2"></i> Creación de contenido automatizado</li>
-                        <li><i class="fas fa-check text-cyan-400 mr-2"></i> Gestión de redes sociales con IA</li>
-                        <li><i class="fas fa-check text-cyan-400 mr-2"></i> Respuestas automáticas a seguidores</li>
-                        <li><i class="fas fa-check text-cyan-400 mr-2"></i> Análisis de tendencias y engagement</li>
-                        <li><i class="fas fa-check text-cyan-400 mr-2"></i> Monetización inteligente</li>
-                    </ul>
-                    <div class="text-cyan-400 font-semibold">Ahorra 20+ horas semanales</div>
-                </div>
-
-                <!-- Empresas Industriales -->
-                <div class="glass-effect p-8 rounded-2xl">
-                    <div class="flex items-center mb-6">
-                        <div class="w-16 h-16 gradient-bg rounded-xl flex items-center justify-center mr-6">
-                            <i class="fas fa-industry text-3xl"></i>
-                        </div>
-                        <h3 class="text-2xl font-bold">Empresas Industriales</h3>
-                    </div>
-                    <ul class="space-y-3 text-gray-300 mb-6">
-                        <li><i class="fas fa-check text-cyan-400 mr-2"></i> Certificación ISO completa</li>
-                        <li><i class="fas fa-check text-cyan-400 mr-2"></i> Automatización de procesos productivos</li>
-                        <li><i class="fas fa-check text-cyan-400 mr-2"></i> Control de calidad con IA</li>
-                        <li><i class="fas fa-check text-cyan-400 mr-2"></i> Gestión documental digital</li>
-                        <li><i class="fas fa-check text-cyan-400 mr-2"></i> Trazabilidad y compliance</li>
-                    </ul>
-                    <div class="text-cyan-400 font-semibold">Cumplimiento normativo garantizado</div>
-                </div>
-
-                <!-- PYMES -->
-                <div class="glass-effect p-8 rounded-2xl">
-                    <div class="flex items-center mb-6">
-                        <div class="w-16 h-16 gradient-bg rounded-xl flex items-center justify-center mr-6">
-                            <i class="fas fa-store text-3xl"></i>
-                        </div>
-                        <h3 class="text-2xl font-bold">PYMES y Comercios</h3>
-                    </div>
-                    <ul class="space-y-3 text-gray-300 mb-6">
-                        <li><i class="fas fa-check text-cyan-400 mr-2"></i> Chatbots de ventas 24/7</li>
-                        <li><i class="fas fa-check text-cyan-400 mr-2"></i> Automatización de atención al cliente</li>
-                        <li><i class="fas fa-check text-cyan-400 mr-2"></i> Sistemas de reservas y citas</li>
-                        <li><i class="fas fa-check text-cyan-400 mr-2"></i> E-commerce integrado</li>
-                        <li><i class="fas fa-check text-cyan-400 mr-2"></i> CRM accesible y potente</li>
-                    </ul>
-                    <div class="text-cyan-400 font-semibold">Digitalización sin complicaciones</div>
-                </div>
-
-                <!-- Profesionales -->
-                <div class="glass-effect p-8 rounded-2xl">
-                    <div class="flex items-center mb-6">
-                        <div class="w-16 h-16 gradient-bg rounded-xl flex items-center justify-center mr-6">
-                            <i class="fas fa-briefcase text-3xl"></i>
-                        </div>
-                        <h3 class="text-2xl font-bold">Profesionales y Consultores</h3>
-                    </div>
-                    <ul class="space-y-3 text-gray-300 mb-6">
-                        <li><i class="fas fa-check text-cyan-400 mr-2"></i> Automatización de propuestas</li>
-                        <li><i class="fas fa-check text-cyan-400 mr-2"></i> Gestión de proyectos inteligente</li>
-                        <li><i class="fas fa-check text-cyan-400 mr-2"></i> Facturación automatizada</li>
-                        <li><i class="fas fa-check text-cyan-400 mr-2"></i> Agendamiento automático</li>
-                        <li><i class="fas fa-check text-cyan-400 mr-2"></i> Seguimiento de clientes</li>
-                    </ul>
-                    <div class="text-cyan-400 font-semibold">Enfócate en lo que realmente importa</div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Por Qué Elegirnos -->
-    <section class="py-24">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-16">
-                <h2 class="text-4xl md:text-5xl font-bold mb-4">
-                    <span class="gradient-text">¿Por Qué Algorixis Innova?</span>
-                </h2>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-                <div class="text-center p-6">
-                    <div class="w-20 h-20 gradient-bg rounded-full flex items-center justify-center mx-auto mb-4">
-                        <i class="fas fa-bolt text-3xl"></i>
-                    </div>
-                    <h3 class="text-xl font-bold mb-2">Implementación Rápida</h3>
-                    <p class="text-gray-400">Soluciones en días, no en meses</p>
-                </div>
-                <div class="text-center p-6">
-                    <div class="w-20 h-20 gradient-bg rounded-full flex items-center justify-center mx-auto mb-4">
-                        <i class="fas fa-chart-line text-3xl"></i>
-                    </div>
-                    <h3 class="text-xl font-bold mb-2">ROI Medible</h3>
-                    <p class="text-gray-400">Resultados cuantificables desde el día 1</p>
-                </div>
-                <div class="text-center p-6">
-                    <div class="w-20 h-20 gradient-bg rounded-full flex items-center justify-center mx-auto mb-4">
-                        <i class="fas fa-headset text-3xl"></i>
-                    </div>
-                    <h3 class="text-xl font-bold mb-2">Soporte Local</h3>
-                    <p class="text-gray-400">Acompañamiento personalizado LATAM</p>
-                </div>
-                <div class="text-center p-6">
-                    <div class="w-20 h-20 gradient-bg rounded-full flex items-center justify-center mx-auto mb-4">
-                        <i class="fas fa-infinity text-3xl"></i>
-                    </div>
-                    <h3 class="text-xl font-bold mb-2">Escalabilidad</h3>
-                    <p class="text-gray-400">Crecemos al ritmo de tu negocio</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- CTA Final -->
-    <section id="contacto" class="py-24 relative overflow-hidden">
-        <div class="absolute inset-0 gradient-bg opacity-30"></div>
-        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative text-center">
-            <h2 class="text-4xl md:text-6xl font-bold mb-6">
-                ¿Listo para transformar tu negocio?
-            </h2>
-            <p class="text-xl text-gray-300 mb-12">
-                Agenda una consultoría gratuita y descubre cómo la IA puede multiplicar tus resultados
-            </p>
-            
-            <div class="glass-effect p-8 rounded-2xl mb-8">
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-left">
-                    <div>
-                        <label class="block text-sm font-medium mb-2">Nombre</label>
-                        <input type="text" class="w-full px-4 py-3 rounded-lg bg-gray-800 border border-gray-700 focus:border-cyan-500 focus:outline-none" placeholder="Tu nombre">
-                    </div>
-                    <div>
-                        <label class="block text-sm font-medium mb-2">Email</label>
-                        <input type="email" class="w-full px-4 py-3 rounded-lg bg-gray-800 border border-gray-700 focus:border-cyan-500 focus:outline-none" placeholder="tu@email.com">
-                    </div>
-                    <div>
-                        <label class="block text-sm font-medium mb-2">Teléfono</label>
-                        <input type="tel" class="w-full px-4 py-3 rounded-lg bg-gray-800 border border-gray-700 focus:border-cyan-500 focus:outline-none" placeholder="+54 9 11...">
-                    </div>
-                </div>
-                <div class="mt-6 text-left">
-                    <label class="block text-sm font-medium mb-2">¿Qué necesitas?</label>
-                    <select class="w-full px-4 py-3 rounded-lg bg-gray-800 border border-gray-700 focus:border-cyan-500 focus:outline-none">
-                        <option>Automatización con IA</option>
-                        <option>Chatbot inteligente</option>
-                        <option>Sistema de Gestión ISO</option>
-                        <option>Desarrollo de software</option>
-                        <option>Contenido automatizado</option>
-                        <option>Otro</option>
-                    </select>
-                </div>
-                <div class="mt-6 text-left">
-                    <label class="block text-sm font-medium mb-2">Mensaje</label>
-                    <textarea rows="4" class="w-full px-4 py-3 rounded-lg bg-gray-800 border border-gray-700 focus:border-cyan-500 focus:outline-none" placeholder="Cuéntanos sobre tu proyecto..."></textarea>
-                </div>
-                <button class="w-full mt-6 gradient-bg py-4 rounded-lg text-xl font-semibold hover:shadow-2xl hover:shadow-cyan-500/50 transition">
-                    <i class="fas fa-paper-plane mr-2"></i> Enviar Consulta
-                </button>
-            </div>
-
-            <div class="flex flex-col md:flex-row justify-center gap-6">
-                <a href="https://wa.me/5491112345678" class="flex items-center justify-center px-8 py-4 bg-green-600 rounded-full hover:bg-green-700 transition">
-                    <i class="fab fa-whatsapp text-2xl mr-3"></i>
-                    <span>WhatsApp</span>
-                </a>
-                <a href="mailto:contacto@algorixisinnova.com" class="flex items-center justify-center px-8 py-4 bg-cyan-600 rounded-full hover:bg-cyan-700 transition">
-                    <i class="fas fa-envelope text-2xl mr-3"></i>
-                    <span>Email</span>
-                </a>
-                <a href="https://linkedin.com" class="flex items-center justify-center px-8 py-4 bg-blue-600 rounded-full hover:bg-blue-700 transition">
-                    <i class="fab fa-linkedin text-2xl mr-3"></i>
-                    <span>LinkedIn</span>
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="bg-gray-900 border-t border-gray-800 py-12">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
-                <div>
-                    <div class="flex items-center space-x-3 mb-4">
-                        <div class="w-10 h-10 gradient-bg rounded-lg flex items-center justify-center">
-                            <i class="fas fa-microchip text-xl"></i>
-                        </div>
-                        <span class="text-xl font-bold">ALGORIXIS INNOVA</span>
-                    </div>
-                    <p class="text-gray-400">Automatización inteligente y sistemas de gestión para empresas que miran al futuro.</p>
-                </div>
-                <div>
-                    <h4 class="font-bold mb-4">Servicios</h4>
-                    <ul class="space-y-2 text-gray-400">
-                        <li><a href="#" class="hover:text-cyan-400">Chatbots IA</a></li>
-                        <li><a href="#" class="hover:text-cyan-400">Automatización</a></li>
-                        <li><a href="#" class="hover:text-cyan-400">Sistemas ISO</a></li>
-                        <li><a href="#" class="hover:text-cyan-400">Desarrollo Web</a></li>
-                    </ul>
-                </div>
-                <div>
-                    <h4 class="font-bold mb-4">Empresa</h4>
-                    <ul class="space-y-2 text-gray-400">
-                        <li><a href="#" class="hover:text-cyan-400">Sobre Nosotros</a></li>
-                        <li><a href="#" class="hover:text-cyan-400">Casos de Éxito</a></li>
-                        <li><a href="#" class="hover:text-cyan-400">Blog</a></li>
-                        <li><a href="#" class="hover:text-cyan-400">Contacto</a></li>
-                    </ul>
-                </div>
-                <div>
-                    <h4 class="font-bold mb-4">Legal</h4>
-                    <ul class="space-y-2 text-gray-400">
-                        <li><a href="#" class="hover:text-cyan-400">Privacidad</a></li>
-                        <li><a href="#" class="hover:text-cyan-400">Términos</a></li>
-                        <li><a href="#" class="hover:text-cyan-400">Cookies</a></li>
-                    </ul>
-                </div>
-            </div>
-            <div class="border-t border-gray-800 pt-8 text-center text-gray-400">
-                <p>&copy; 2026 Algorixis Innova. Todos los derechos reservados. | Hecho con <i class="fas fa-heart text-red-500"></i> en Latinoamérica</p>
-            </div>
-        </div>
-    </footer>
-
-    <!-- Script para smooth scroll -->
-    <script>
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                const target = document.querySelector(this.getAttribute('href'));
-                if (target) {
-                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-                }
-            });
-        });
-    </script>
+const f=document.getElementById('f'), ok=document.getElementById('ok');
+f.addEventListener('submit',e=>{
+  e.preventDefault();
+  const v=id=>document.getElementById(id).value.trim();
+  if(!v('fn')||!v('fm')){ok.style.display='block';ok.textContent='Completá tu nombre y tu email.';return}
+  const body=`Nombre: ${v('fn')}\nEmpresa: ${v('fe')}\nEmail: ${v('fm')}\nRubro: ${v('fr')}\nInterés: ${v('fq')}\n\n${v('fx')}`;
+  const href='mailto:algorixisinova@gmail.com?subject='+encodeURIComponent('Consulta web: '+v('fq'))+'&body='+encodeURIComponent(body);
+  ok.style.display='block';
+  ok.textContent='Se abrió tu programa de correo con la consulta lista. Si no se abrió, escribinos a algorixisinova@gmail.com.';
+  location.href=href;
+});
+}
+</script>
 </body>
 </html>

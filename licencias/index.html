@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Avisos de licencia</title>
+<meta name="claude:search" content="Página de avisos de licencia de Algorixis Innova. Lista el software de código abierto sobre el que se construyen sus productos, con su licencia, copyright y enlace al repositorio. Página de créditos y atribuciones de terceros.">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#071a24);--ink:light-dark(#0b1f2a,#e6f4f8);--mute:light-dark(#4a6270,#9fbac6);--line:light-dark(#d4e6ec,#1b3d4c);--sea:#0891b2}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif}
+header{background:#0c4a6e;color:#fff;padding:28px max(5vw,16px)}
+header a{color:#cde9f2}
+h1{font:800 clamp(30px,4vw,42px)/1.1 Manrope,Inter,sans-serif;margin:8px 0 0}
+main{max-width:1000px;margin:auto;padding:32px max(5vw,16px) 60px}
+p{max-width:68ch}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;margin:20px 0}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;color:var(--mute)}
+td small{color:var(--mute)}
+a{color:var(--sea)}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;color:var(--mute)}}
+</style>
+</head>
+<body>
+<header><a href="../">← Volver a Algorixis Innova</a><h1>Avisos de licencia</h1></header>
+<main>
+<p>Los productos de ALGORIXIS INNOVA se construyen sobre software de código abierto. Agradecemos a sus autores y respetamos sus licencias. La marca Innova, sus logos y las apps propias son de ALGORIXIS INNOVA.</p>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Producto Innova</th><th>Software de base</th><th>Licencia</th><th>Copyright</th></tr></thead>
+<tbody id="t"></tbody>
+</table></div>
+<p>El código fuente de ERPNext que se entrega con Innova 2.0, con sus cambios, está disponible para cada cliente bajo la licencia GPLv3. Pedilo a algorixisinova@gmail.com.</p>
+<p>De Activepieces y Chatwoot solo se usa la edición comunitaria. Sus carpetas con licencia comercial no forman parte de Innova.</p>
+<p>Los avisos completos con el texto de cada licencia están en los archivos NOTICE de cada producto.</p>
+</main>
+<script>
+{
+const rows=[
+['Innova 2.0','Frappe Framework','https://github.com/frappe/frappe','MIT','Frappe Technologies Pvt. Ltd.'],
+['Innova 2.0','ERPNext','https://github.com/frappe/erpnext','GPLv3','Frappe Technologies Pvt. Ltd.'],
+['Innova 2.0','Apache Superset','https://github.com/apache/superset','Apache 2.0','The Apache Software Foundation'],
+['Innova 2.0','Activepieces (edición comunitaria)','https://github.com/activepieces/activepieces','MIT','Activepieces Inc.'],
+['Innova 2.0','Chatwoot (edición comunitaria)','https://github.com/chatwoot/chatwoot','MIT','Chatwoot Inc.'],
+['Innova Finanzas','Actual Budget','https://github.com/actualbudget/actual','MIT','James Long y colaboradores'],
+['Innova Publica','Ghost','https://github.com/TryGhost/Ghost','MIT','Ghost Foundation'],
+['Innova Inventario','InvenTree','https://github.com/inventree/InvenTree','MIT','InvenTree Developers'],
+['Innova Social','Mixpost Lite','https://github.com/inovector/mixpost','MIT','Dima Botezatu, Inovector']
+];
+const l=['Producto Innova','Software de base','Licencia','Copyright'];
+document.getElementById('t').innerHTML=rows.map(([p,n,u,li,c])=>`<tr><td data-l="${l[0]}">${p}</td><td data-l="${l[1]}"><a href="${u}">${n}</a></td><td data-l="${l[2]}">${li}</td><td data-l="${l[3]}">${c}</td></tr>`).join('');
+}
+</script>
+</body>
+</html>
