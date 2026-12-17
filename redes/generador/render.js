@@ -21,7 +21,7 @@ const temas = {
       <div style="position:absolute;left:90px;right:90px;bottom:300px;font-size:46px;line-height:1.3;color:${ac === '#ffffff' ? '#e0f7fb' : ac};font-weight:600">${esc(q.s)}</div>
       <div style="position:absolute;left:90px;right:90px;bottom:90px;display:flex;justify-content:space-between;align-items:center;border-top:3px solid rgba(255,255,255,.25);padding-top:40px">
         <span style="font-size:38px;font-weight:800;letter-spacing:2px;white-space:nowrap">ALGORIXIS <span style="color:${ac}">INNOVA</span></span>
-        <span style="font-size:27px;opacity:.85;white-space:nowrap">Tucumán · algorixis-innova.netlify.app</span></div>
+        <span style="font-size:32px;opacity:.9;white-space:nowrap">📲 WhatsApp 381 341-4585</span></div>
     </body></html>`);
     await p.screenshot({ path: `${process.argv[3] || (__dirname + '/img')}/${q.f.slice(0,10)}-${q.f.slice(11,13)}${q.f.slice(14,16)}.png` });
   }
