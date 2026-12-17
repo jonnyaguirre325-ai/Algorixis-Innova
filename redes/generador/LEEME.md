@@ -19,5 +19,6 @@ sin repetir pilar en el mismo día, con al menos un llamado al diagnóstico grat
 
 `node video.js videos.json ../videos` arma videos verticales de 1080x1920 con placas de 3 segundos y fundido
 (necesita ffmpeg). Ver `ejemplo-videos-2026-12-18.json`. Cada video genera también una portada `-portada.jpg`.
+Imágenes y videos usan la marca de la web (marca.js: fondo #0a0e14, dorado #f59e0b, Playfair Display + Inter, logo en marca/logo.png). En los títulos, *palabra* se pinta en dorado; si no hay asteriscos se pinta la última palabra.
 Los videos salen sin música: se programan a las 17:00 en Facebook (Reel), Instagram (Reel), TikTok, YouTube (Short) y LinkedIn.
 Todas las piezas llevan el WhatsApp de la empresa: 381 341-4585.
