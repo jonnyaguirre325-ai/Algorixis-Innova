@@ -13,7 +13,7 @@ sin repetir pilar en el mismo día, con al menos un llamado al diagnóstico grat
 ## Reglas
 - Tono: español rioplatense (vos), cercano, sin prometer cifras que no se puedan comprobar.
 - No nombrar clientes reales sin permiso. INMETAL y los clientes de Euler no se mencionan.
-- Enlace oficial: https://algorixis-innova.netlify.app (#prueba-gratis, #contacto, #caso).
+- Enlace oficial: https://algorixisinnova.com.ar (#prueba-gratis, #contacto, #caso).
 
 ## Videos (Reels, TikTok, Shorts)
 

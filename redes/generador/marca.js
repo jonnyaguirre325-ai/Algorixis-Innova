@@ -1,4 +1,4 @@
-// Plantilla de marca ALGORIXIS INNOVA (mismos colores y letras que algorixis-innova.netlify.app)
+// Plantilla de marca ALGORIXIS INNOVA (mismos colores y letras que algorixisinnova.com.ar)
 const fs = require('fs');
 const logo = 'data:image/png;base64,' + fs.readFileSync(__dirname + '/marca/logo.png').toString('base64');
 const C = { bg: '#0a0e14', bg3: '#131a24', border: '#1e2836', border2: '#2a3648', text: '#e8ecf1', text2: '#9aa7b8', text3: '#6b7a8f', accent: '#f59e0b', accent2: '#fbbf24', teal: '#22d3ee' };
@@ -30,7 +30,7 @@ function etiqueta(t, size) {
 }
 function pie(bottom, size) {
   return `<div style="position:absolute;left:90px;right:90px;bottom:${bottom}px;display:flex;justify-content:space-between;align-items:center;border-top:2px solid ${C.border};padding-top:${size*1.2}px">
-    <span style="font-family:'JetBrains Mono',monospace;font-size:${size*0.75}px;color:${C.text3};white-space:nowrap">algorixis-innova.netlify.app</span>
+    <span style="font-family:'JetBrains Mono',monospace;font-size:${size*0.75}px;color:${C.text3};white-space:nowrap">algorixisinnova.com.ar</span>
     <span style="background:${C.accent};color:${C.bg};font-weight:700;font-size:${size}px;padding:${size*0.5}px ${size*1.1}px;border-radius:999px;white-space:nowrap">📲 WhatsApp ${WHATSAPP}</span></div>`;
 }
 async function listo(p) { await p.evaluate(() => document.fonts.ready); await p.waitForTimeout(150); }

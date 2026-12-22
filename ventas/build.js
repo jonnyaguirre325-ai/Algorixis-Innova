@@ -10,7 +10,7 @@ const S=[
 ['Garantía','Sin riesgo','Si no te sirve, <em>no la pagás</em>',['50% al aceptar y 50% al entregar el informe','Si el informe no te resulta útil, no pagás el segundo 50%']],
 ['Cómo seguimos','Después de la pre-auditoría','De la brecha a la <em>certificación</em>',['1. Implementación: documentación, sistema y capacitación (3 a 6 meses)','2. Acompañamiento hasta la auditoría de certificación','3. Abono mensual: soporte, auditoría interna y sistema en la nube']],
 ['Experiencia','Lo que ya funciona','En operación en una <em>metalúrgica</em> de Tucumán',['Sistema integrado ISO 9001, 14001 y 45001','Hallazgos y acciones correctivas en un solo tablero','Trazabilidad por etapa para un laboratorio óptico (OptiTraza)']],
-['cierre','','Pedí tu <em>pre-auditoría</em>','WhatsApp 381 341-4585 · algorixis-innova.netlify.app'],
+['cierre','','Pedí tu <em>pre-auditoría</em>','WhatsApp 381 341-4585 · algorixisinnova.com.ar'],
 ];
 const css=`*{margin:0;box-sizing:border-box}body{font-family:Inter,sans-serif}
 .s{width:1920px;height:1080px;position:relative;overflow:hidden;background:#0a0e14;color:#e8ecf1;page-break-after:always;padding:110px 140px}
@@ -25,7 +25,7 @@ ul{margin-top:56px;list-style:none}li{font-size:40px;color:#c9d2dd;margin-bottom
 .foot{position:absolute;bottom:0;left:0;right:0;display:flex;justify-content:space-between;font-family:'JetBrains Mono',monospace;font-size:24px;color:#6b7a8f}
 .big h1{font-size:140px;margin-top:150px}.pill{display:inline-block;margin-top:60px;padding:22px 44px;border-radius:60px;background:#f59e0b;color:#0a0e14;font-weight:700;font-size:44px;align-self:flex-start}`;
 let html='<html><head><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Playfair+Display:wght@700&family=JetBrains+Mono&display=swap" rel="stylesheet"><style>'+css+'</style></head><body>';
-S.forEach((s,i)=>{const hd='<div class="h"><img src="'+logo+'">ALGORIXIS <b>INNOVA</b></div>';const ft='<div class="foot"><span>algorixis-innova.netlify.app</span><span>'+(i+1)+' / 10</span></div>';
+S.forEach((s,i)=>{const hd='<div class="h"><img src="'+logo+'">ALGORIXIS <b>INNOVA</b></div>';const ft='<div class="foot"><span>algorixisinnova.com.ar</span><span>'+(i+1)+' / 10</span></div>';
  if(s[0]==='portada'||s[0]==='cierre'){html+='<div class="s big"><div class="c">'+hd+'<h1>'+s[2]+'</h1>'+(s[0]==='cierre'?'<div class="pill">📲 '+s[3]+'</div>':'<div class="sub">'+s[3]+'</div>')+ft+'</div></div>';}
  else html+='<div class="s"><div class="c">'+hd+'<span class="tag">'+s[1]+'</span><h1>'+s[2]+'</h1><ul>'+s[3].map(x=>'<li>'+x+'</li>').join('')+'</ul>'+ft+'</div></div>';});
 html+='</body></html>';fs.writeFileSync('presentacion.html',html);
