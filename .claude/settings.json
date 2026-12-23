@@ -1,0 +1,22 @@
+{
+  "enabledPlugins": {
+    "ponytail@ponytail": true,
+    "graphify@graphify": true
+  },
+  "extraKnownMarketplaces": {
+    "ponytail": {
+      "source": {
+        "source": "github",
+        "repo": "DietrichGebert/ponytail",
+        "ref": "v5.4.0"
+      }
+    },
+    "graphify": {
+      "source": {
+        "source": "github",
+        "repo": "Graphify-Labs/graphify",
+        "ref": "v0.9.132"
+      }
+    }
+  }
+}
